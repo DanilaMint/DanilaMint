@@ -1,5 +1,5 @@
 # Good time!
-I am Danila Mint (Danila Kouzmenko). I interesting in programming and write low-level software. Make yourself here
+I am Danila Mint (Danila Kouzmenko). 
 
 ![Rust](https://img.shields.io/badge/-Rust-black?logo=rust&logoColor=white&style=flat)
 ![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white&style=flat)
@@ -24,4 +24,3 @@ I am Danila Mint (Danila Kouzmenko). I interesting in programming and write low-
 </a>
 
 ---
-Let's make our world better!
